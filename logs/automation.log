@@ -1,0 +1,19 @@
+14:39:52.152 [main] INFO  testCases.TC001_LoginTest - ******* Starting TC_001_LoginTest ********
+14:39:53.387 [main] INFO  testCases.TC001_LoginTest - ******* Finished TC_001_LoginTest ********
+14:44:30.350 [TestNG-tests-1] INFO  testCases.TC001_LoginTest - ******* Starting TC_001_LoginTest ********
+14:44:33.904 [TestNG-tests-1] INFO  testCases.TC001_LoginTest - ******* Finished TC_001_LoginTest ********
+14:44:35.149 [TestNG-tests-3] INFO  testCases.TC001_LoginTest - ******* Starting TC_001_LoginTest ********
+14:44:36.867 [TestNG-tests-3] INFO  testCases.TC001_LoginTest - ******* Finished TC_001_LoginTest ********
+17:00:47.245 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\lenovo\OneDrive\Desktop\Selenium Testing\QA_Automation_Assignment\testng.xml"
+17:03:10.057 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\lenovo\OneDrive\Desktop\Selenium Testing\QA_Automation_Assignment\testng.xml"
+17:04:46.960 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\lenovo\OneDrive\Desktop\Selenium Testing\QA_Automation_Assignment\testng.xml"
+17:06:04.754 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\lenovo\OneDrive\Desktop\Selenium Testing\QA_Automation_Assignment\testng.xml"
+21:36:41.712 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\lenovo\OneDrive\Desktop\Selenium Testing\QA_Automation_Assignment\testng.xml"
+21:37:45.853 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\lenovo\OneDrive\Desktop\Selenium Testing\QA_Automation_Assignment\Test_Output\crossbrowsertesting.xml"
+21:37:46.278 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\lenovo\OneDrive\Desktop\Selenium Testing\QA_Automation_Assignment\Test_Output\crossbrowsertesting.xml
+
+21:39:34.983 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\lenovo\OneDrive\Desktop\Selenium Testing\QA_Automation_Assignment\Test_Output\crossbrowsertesting.xml"
+21:39:36.043 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\lenovo\OneDrive\Desktop\Selenium Testing\QA_Automation_Assignment\Test_Output\crossbrowsertesting.xml
+
